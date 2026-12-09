@@ -1,0 +1,29 @@
+name: brand check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  brand-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate brand pack
+        run: npx qshield brand check brand --out sample.pdf
+      - run: npm test
+      - name: Upload sample report
+        uses: actions/upload-artifact@v4
+        with:
+          name: sample-report
+          path: sample.pdf
+          retention-days: 14

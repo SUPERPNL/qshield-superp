@@ -1,0 +1,22 @@
+qshield-superp
+Copyright 2026 Superp. All rights reserved.
+
+This repository contains Superp brand assets and configuration only.
+
+- brand/brand.json, brand/logo.png and brand/source/logo.svg (the "superp"
+  wordmark, colours and texts) are proprietary Superp brand assets. They are
+  NOT licensed under the Apache License 2.0 and may not be reused outside
+  Superp engagements without permission from Superp.
+
+- brand/fonts/Raleway-Regular.ttf and brand/fonts/Raleway-Bold.ttf are the
+  Raleway typeface, Copyright 2010 The Raleway Project Authors, with Reserved
+  Font Name "Raleway". They are unmodified static instances as distributed by
+  Google Fonts and are licensed under the SIL Open Font License 1.1; see
+  brand/fonts/OFL.txt.
+
+- bin/qshield-superp.mjs and test/ are thin glue code by Superp.
+
+QuantumShield itself (@opensf/qshield) is NOT part of this repository. It is
+installed from npm as a dependency, Copyright the Open Systems Foundation,
+licensed under the Apache License 2.0. See its own LICENSE and NOTICE files in
+node_modules/@opensf/qshield/.

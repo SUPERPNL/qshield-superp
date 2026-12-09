@@ -1,0 +1,28 @@
+{
+  "name": "@superp/qshield-superp",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Superp brand pack and wrapper for the QuantumShield qshield CLI (@opensf/qshield).",
+  "type": "module",
+  "license": "SEE LICENSE IN NOTICE",
+  "bin": {
+    "qshield-superp": "bin/qshield-superp.mjs"
+  },
+  "files": [
+    "bin/",
+    "brand/",
+    "NOTICE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "brand:check": "qshield brand check brand",
+    "brand:sample": "qshield brand check brand --out sample.pdf"
+  },
+  "dependencies": {
+    "@opensf/qshield": "0.1.1"
+  }
+}
