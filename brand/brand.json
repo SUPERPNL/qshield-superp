@@ -1,0 +1,29 @@
+{
+  "$schema": "../node_modules/@opensf/qshield/schemas/brand.v1.schema.json",
+  "schema": "qshield.brand/v1",
+  "displayName": "Superp",
+  "reportTitle": "Post-Quantum Readiness Report",
+  "homepage": "https://www.superp.nl",
+  "colors": {
+    "accent": "#39C2DD",
+    "ink": "#00343C",
+    "panel": "#F5F0EA",
+    "callout": "#F2E6D0",
+    "hairline": "#E2E6E7"
+  },
+  "fonts": {
+    "regular": "fonts/Raleway-Regular.ttf",
+    "bold": "fonts/Raleway-Bold.ttf"
+  },
+  "logo": "logo.png",
+  "coverNote": "Prepared by Superp for {orgName}",
+  "footer": "superp.nl · Confidential",
+  "agent": {
+    "defaultRegions": ["NL", "EU"],
+    "defaultOverlays": ["nis2", "dora", "gdpr"],
+    "outputDir": "~/superp-qshield/{orgAlias}-{date}",
+    "contact": "Superp security team, security@superp.nl",
+    "onSiteRules": ["Output stays on the customer machine", "Ask before --probe-tls"],
+    "reportSkill": "superp-word-document"
+  }
+}

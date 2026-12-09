@@ -1,0 +1,20 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "rangeStrategy": "pin",
+  "packageRules": [
+    {
+      "description": "Upstream QuantumShield: one PR per release, CI runs the brand check against it.",
+      "matchPackageNames": ["@opensf/qshield"],
+      "groupName": null,
+      "labels": ["upstream"],
+      "automerge": false,
+      "minimumReleaseAge": "2 days"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "pinDigests": true,
+      "groupName": "github actions"
+    }
+  ]
+}
